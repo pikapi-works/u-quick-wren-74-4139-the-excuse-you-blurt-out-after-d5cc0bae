@@ -5,14 +5,16 @@ network, no clock, no randomness.
 
 The line is built from its two beats — the good-news framing that tries
 to sell a disaster as an upgrade, and the casualty report smuggled in
-after the comma — joined so it blurts out in one breath.
+after the comma — joined so it blurts out in one breath. Neither beat
+works alone: the framing without the casualty is just a lie, and the
+casualty without the framing is just a confession.
 """
 from pathlib import Path
 
-GOOD_NEWS = "Good news: I just freed up a lot of storage,"
+FRAMING = "Good news: I just freed up a lot of storage,"
 CASUALTY = "and everyone's Friday is now a team-building exercise."
 
-TEXT = GOOD_NEWS + " " + CASUALTY + "\n"
+TEXT = FRAMING + " " + CASUALTY + "\n"
 
 
 def main():
